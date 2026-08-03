@@ -5,7 +5,7 @@ class forgejo (
   String[1] $group,
   Hash $user_options,
   Hash $group_options,
-  Enum['postgresql', 'sqlite'] $database_type,
+  Enum['mysql', 'postgresql', 'sqlite'] $database_type,
   String $database_host,
   String $database_name,
   String $database_user,
