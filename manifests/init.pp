@@ -9,6 +9,7 @@ class forgejo (
   String $database_user,
   String $database_password,
   Stdlib::Absolutepath $config_dir,
+  Boolean $manage_user,
 ) {
   contain forgejo::install
   contain forgejo::database
