@@ -1,7 +1,7 @@
 class forgejo::install(
   String[1] $download_source,
 ) {
-  if $manage_user {
+  if $forgejo::manage_user {
     group { $forgejo::group:
       ensure => present,
       *      => $forgejo::group_options,
