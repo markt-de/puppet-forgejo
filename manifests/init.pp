@@ -12,6 +12,7 @@ class forgejo (
   String $database_password,
   Stdlib::Absolutepath $config_dir,
   Boolean $manage_user,
+  Hash[String[1], Hash[String[1], Data]] $custom_settings,
 ) {
   contain forgejo::install
   contain forgejo::database
